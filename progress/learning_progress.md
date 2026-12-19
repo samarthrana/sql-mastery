@@ -6,7 +6,9 @@ _Last updated: 2026-12-19_
 - **Studied:** DataLemur SQL Basics and Intermediate tutorials, including their in-lesson questions. It felt like a lot to remember at once.
 - **Practising now:** LeetCode "SQL 50" study plan in PostgreSQL, first four sections only: Select (5), Basic Joins (9), Basic Aggregate Functions (8), Sorting and Grouping (7). That's 29 problems. LeetCode tracks which ones are solved. Skip any Premium-locked problem.
 - **My known gap (self-reported):** I understand concepts one at a time but struggle when a problem needs two or three of them together.
-- **Not yet assessed:** the diagnostic hasn't been done yet, so nothing counts as mastered. See `concept_mastery.md`.
+- **Level (diagnostic, 2026-12-19):** beginner. I know the clauses and have solved some easy problems. The diagnostic stopped after Q2 because I chose to end it. What it showed: NULL handling and turning logic into a JOIN are the first gaps. See `concept_mastery.md`.
+- **Current stage:** Stage 1 (Foundations), focus on NULL and three-valued logic, then the LeetCode Select section.
+- **How I like to learn:** short replies, small tables, one thing at a time. Long walls of text in the terminal don't work for me.
 
 ## How I practise
 1. Have an honest **10-minute attempt** before asking for any hint.
@@ -37,3 +39,4 @@ Why CTEs come before window functions: "top 3 per group" needs a window function
 | Date | What we did | Next |
 |---|---|---|
 | 2026-12-19 | Set up the project, roadmap and progress files | Diagnostic assessment (a few practical questions) |
+| 2026-12-19 | Diagnostic Q1 (WHERE `<>` + NULL + ORDER BY DESC) and Q2 (self join, started). Ended early by choice. Placed at Stage 1. | Short NULL practice (WHERE with NULL, NULL sort order), then LeetCode Select: start with Find Customer Referee |

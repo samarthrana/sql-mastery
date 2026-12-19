@@ -28,6 +28,10 @@ If nothing is assessed yet, run the short diagnostic first (section 17), one que
 4. Write a solved problem's notes into `practice/leetcode_sql_50/<section>.md` **only after I've solved it** or asked for the solution. Use my query, what went wrong and the lesson.
 5. Commit, then ask before pushing.
 
+## How to talk to me
+- Keep terminal replies **short**: one idea at a time, small tables, no long walls of text.
+- Don't publish artifacts or make HTML pages. Everything lives in this folder's Markdown files.
+
 ## Housekeeping
 - Folder names carry no numbers. The learning order is in `README.md` and the roadmap in `progress/learning_progress.md`.
 - Create a topic file only when we study that topic. Update existing notes instead of duplicating them.

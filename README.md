@@ -5,7 +5,8 @@ Learning SQL from the ground up in PostgreSQL. The goal is to solve unfamiliar p
 ## Start here
 - `PROJECT_INSTRUCTIONS.md`: how my teacher (any AI, or a person) should teach, test and track me. It works on any platform.
 - `KICKOFF.md`: the message that opens the first session.
-- `CLAUDE.md`: loads the instructions into Claude Code automatically.
+- `CLAUDE.md`: loads the instructions into Claude Code automatically, plus the session routine.
+- `progress/learning_progress.md`: where I am right now, and the roadmap with its gates.
 
 ## Learning order
 Folder names have no numbers. The order lives here:

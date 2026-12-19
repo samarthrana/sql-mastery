@@ -20,9 +20,9 @@ _Nothing yet. The diagnostic comes first._
 |---|---|---|
 | Combining 2–3 concepts in an unfamiliar problem | Self-reported: I know the parts but can't put them together | 2026-12-19, my own assessment |
 | `<>` (not equal) | Read it as `=` on the first try; fixed after one explanation | 2026-12-19, diagnostic Q1 |
-| NULL in WHERE (three-valued logic) | Kept a row with dept NULL for `dept <> 'IT'`. Didn't know a comparison with NULL gives UNKNOWN, and WHERE drops it | 2026-12-19, diagnostic Q1 |
+| NULL in WHERE (three-valued logic) | Kept a row with dept NULL for `dept <> 'IT'`. Didn't know a comparison with NULL gives UNKNOWN, and WHERE drops it. I had already solved Find Customer Referee (the same trap), so I'd likely learned the pattern without the reason behind it | 2026-12-19, diagnostic Q1 |
 | NULL sort order (PostgreSQL) | Put NULL last under `DESC`, and kept that answer after the rule was explained ("unknown goes last"). PostgreSQL puts NULL first under DESC | 2026-12-19, diagnostic Q1 |
-| SELF JOIN / joining to look up a value | Described the logic correctly ("get the manager's name from manager_id") but couldn't turn it into a query | 2026-12-19, diagnostic Q2 |
+| SELF JOIN / joining to look up a value | Described the logic correctly ("get the manager's name from manager_id") but couldn't turn it into a query. Needed ChatGPT for Product Sales Analysis I (basic join) and Average Time of Process per Machine (self join) | 2026-12-19, diagnostic Q2 + LeetCode |
 | Habit: checking each row on the sample data | Skipped the row-by-row check twice when asked; that check would have caught the NULL row | 2026-12-19, diagnostic Q1 |
 
 ## Encountered, not yet assessed

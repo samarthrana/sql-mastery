@@ -7,6 +7,7 @@ _Last updated: 2026-12-19_
 - **Practising now:** LeetCode "SQL 50" study plan in PostgreSQL, first four sections only: Select (5), Basic Joins (9), Basic Aggregate Functions (8), Sorting and Grouping (7). That's 29 problems. LeetCode tracks which ones are solved. Skip any Premium-locked problem.
 - **My known gap (self-reported):** I understand concepts one at a time but struggle when a problem needs two or three of them together.
 - **Level (diagnostic, 2026-12-19):** beginner. I know the clauses and have solved some easy problems. The diagnostic stopped after Q2 because I chose to end it. What it showed: NULL handling and turning logic into a JOIN are the first gaps. See `concept_mastery.md`.
+- **LeetCode solved (as of 2026-12-19):** Select 5/5. Basic Joins 5 so far: Replace Employee ID With The Unique Identifier, Product Sales Analysis I*, Customer Who Visited but Did Not Make Any Transactions, Rising Temperature, Average Time of Process per Machine*. (* = solved with ChatGPT's help, so not counted as independent.) Next unsolved: Employee Bonus.
 - **Current stage:** Stage 1 (Foundations), focus on NULL and three-valued logic, then the LeetCode Select section.
 - **How I like to learn:** short replies, small tables, one thing at a time. Long walls of text in the terminal don't work for me.
 
@@ -39,4 +40,4 @@ Why CTEs come before window functions: "top 3 per group" needs a window function
 | Date | What we did | Next |
 |---|---|---|
 | 2026-12-19 | Set up the project, roadmap and progress files | Diagnostic assessment (a few practical questions) |
-| 2026-12-19 | Diagnostic Q1 (WHERE `<>` + NULL + ORDER BY DESC) and Q2 (self join, started). Ended early by choice. Placed at Stage 1. | Short NULL practice (WHERE with NULL, NULL sort order), then LeetCode Select: start with Find Customer Referee |
+| 2026-12-19 | Diagnostic Q1 (WHERE `<>` + NULL + ORDER BY DESC) and Q2 (self join, started). Ended early by choice. Placed at Stage 1. | Employee Bonus (LeetCode, Basic Joins): LEFT JOIN + the NULL gap. Then the rest of Basic Joins |

@@ -1,14 +1,12 @@
 # CLAUDE.md — SQL Mastery
 
-Working rules for any Claude session in this repo.
+@PROJECT_INSTRUCTIONS.md
 
-## Purpose
-Help me master SQL by breaking problems down, not by handing over solutions.
-
-## How to work
-<!-- TO BE FILLED: Samarth's training prompt goes here. -->
-
-## Defaults until the prompt above is filled
-- Dialect: PostgreSQL.
-- Don't write the final query unless I ask for it.
-- Never push without my go-ahead.
+## Claude Code housekeeping
+- The teaching rules are in `PROJECT_INSTRUCTIONS.md` (imported above) so they stay portable. Don't copy them here.
+- Folder names carry no numbers. The learning order is in `README.md`.
+- Create a topic file only when we study that topic, and update existing notes instead of duplicating them.
+- LeetCode SQL 50 work goes in `practice/leetcode_sql_50/<section>.md`.
+- At the end of a session: update `progress/`, commit, then ask before pushing.
+- The repo is **public**: no personal or work details in any file.
+- Push from this folder: `export GITHUB_TOKEN=` then `git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push`.
